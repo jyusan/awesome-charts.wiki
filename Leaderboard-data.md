@@ -6,28 +6,28 @@
 The relevant XML structure is `response -> entries`. entries contains the player data, as:
 ```xml
 <entry>
-<steamid>76561198054117546</steamid>
-<score>125876</score>
-<rank>6260</rank>
+<steamid>76561198067138229</steamid>
+<score>125870</score>
+<rank>6268</rank>
 <ugcid>-1</ugcid>
-<details>020000005f020000a50300009e000000740000000300000008000000120000000a0000000000000000000000</details>
+<details>020000005a020000c8030000640000006e00000008000000190000000d0000000b0000000300000000000000</details>
 </entry>
 ```
-The first few elements are self explenatory. The `details` element contains 11 8 byte hexadecimal entries that can be decoded by reversing the order of the 2 digit numbers in the block, for example: `5f020000 => 0000025f => 607`
+The first few elements are self explenatory. The `details` element contains 11 8 byte hexadecimal entries that can be decoded to decimal by reversing the order of the 2 digit numbers in the block, for example: `5a020000 => 0000025a => 602`
 
 | Position | Value  | Example | Example decoded |
 | :---------------: |:---------------:| :---------------:|:---------------:|
 | 1 | LCT_ENTRY_VERSION | 02000000 | 2 | 
-| 2 | centered        |   $12 | $1600 |
-| 3 | are neat        |    $1 | $1600 |
-| 4 | LCT_ENTRY_VERSION | 02000000 | 2 | 
-| 5 | LCT_ENTRY_VERSION | 02000000 | 2 | 
-| 6 | LCT_ENTRY_VERSION | 02000000 | 2 | 
-| 7 | LCT_ENTRY_VERSION | 02000000 | 2 | 
-| 8 | LCT_ENTRY_VERSION | 02000000 | 2 | 
-| 9 | LCT_ENTRY_VERSION | 02000000 | 2 | 
-| 10 | LCT_ENTRY_VERSION | 02000000 | 2 | 
-| 11 | LCT_ENTRY_VERSION | 02000000 | 2 | 
+| 2 | LCT_WINS | 5a020000 | 602 |
+| 3 | LCT_LOSSES | c8030000 | 968 |
+| 4 | LCT_KILLS | 64000000 | 100 | 
+| 5 | LCT_DEATHS | 6e000000 | 110 | 
+| 6 | LCT_PRESTIGE_LEVEL | 08000000 | 8 | 
+| 7 | LCT_FAVORITE_CLASS_INDEX | 19000000 | 25 | 
+| 8 | LCT_SEASON_WINS | 0d000000 | 13 | 
+| 9 | LCT_SEASON_LOSSES | 0b000000 | 11 | 
+| 10 | LCT_PRESTIGE_ICON_CONTRIBUTION_PRIMARY | 03000000 | 3 | 
+| 11 | LCT_PRESTIGE_ICON_CONTRIBUTION_SECONDARY | 00000000 | 0 | 
 
 ## Credit
 Partially based on [this post](http://www.awesomenauts.com/forum/viewtopic.php?p=401938#p401938)
