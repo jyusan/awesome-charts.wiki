@@ -13,7 +13,7 @@ The relevant XML structure is `response -> entries`. entries contains the player
 <details>020000005a020000c8030000640000006e00000008000000190000000d0000000b0000000300000000000000</details>
 </entry>
 ```
-The first few elements are self explenatory. The `details` element contains 11 8 byte hexadecimal entries that can be decoded to decimal by reversing the order of the 2 digit numbers in the block, for example: `5a020000 => 0000025a => 602`
+The first few elements are self explanatory. The `details` element contains 11 8 byte hexadecimal entries that can be decoded to decimal by reversing the order of the 2 digit numbers in the block, for example: `5a020000 => 0000025a => 602`
 
 | Position | Value  | Example | Example decoded |
 | :---------------: |:---------------:| :---------------:|:---------------:|
