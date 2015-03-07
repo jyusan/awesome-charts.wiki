@@ -17,17 +17,17 @@ The first few elements are self explenatory. The `details` element contains 11 8
 
 | Position | Value  | Example | Example decoded |
 | :---------------: |:---------------:| :---------------:|:---------------:|
-| 1 | LCT_ENTRY_VERSION | 02000000 | 2 | 
-| 2 | LCT_WINS | 5a020000 | 602 |
-| 3 | LCT_LOSSES | c8030000 | 968 |
-| 4 | LCT_KILLS | 64000000 | 100 | 
-| 5 | LCT_DEATHS | 6e000000 | 110 | 
-| 6 | LCT_PRESTIGE_LEVEL | 08000000 | 8 | 
-| 7 | LCT_FAVORITE_CLASS_INDEX | 19000000 | 25 | 
-| 8 | LCT_SEASON_WINS | 0d000000 | 13 | 
-| 9 | LCT_SEASON_LOSSES | 0b000000 | 11 | 
-| 10 | LCT_PRESTIGE_ICON_CONTRIBUTION_PRIMARY | 03000000 | 3 | 
-| 11 | LCT_PRESTIGE_ICON_CONTRIBUTION_SECONDARY | 00000000 | 0 | 
+| 1 | entry version | 02000000 | 2 | 
+| 2 | wins | 5a020000 | 602 |
+| 3 | losses | c8030000 | 968 |
+| 4 | kills | 64000000 | 100 | 
+| 5 | deaths | 6e000000 | 110 | 
+| 6 | prestige level | 08000000 | 8 | 
+| 7 | favorite class index | 19000000 | 25 | 
+| 8 | season wins | 0d000000 | 13 | 
+| 9 | season losses | 0b000000 | 11 | 
+| 10 | contribution icon (primary) | 03000000 | 3 | 
+| 11 | contribution icon (secondary) | 00000000 | 0 | 
 
 ## Credit
 Partially based on [this post](http://www.awesomenauts.com/forum/viewtopic.php?p=401938#p401938)
