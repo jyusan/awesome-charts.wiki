@@ -18,10 +18,10 @@ The first few elements are self explanatory. The `details` element contains 11 8
 | Position | Value  | Example | Example decoded |
 | :---------------: |:---------------:| :---------------:|:---------------:|
 | 1 | entry version | 02000000 | 2 | 
-| 2 | wins | 5a020000 | 602 |
-| 3 | losses | c8030000 | 968 |
-| 4 | kills | 64000000 | 100 | 
-| 5 | deaths | 6e000000 | 110 | 
+| 2 | wins (all time) | 5a020000 | 602 |
+| 3 | losses (all time) | c8030000 | 968 |
+| 4 | kills (season) | 64000000 | 100 | 
+| 5 | deaths (season) | 6e000000 | 110 | 
 | 6 | prestige level | 08000000 | 8 | 
 | 7 | favorite class index | 19000000 | 25 | 
 | 8 | season wins | 0d000000 | 13 | 
